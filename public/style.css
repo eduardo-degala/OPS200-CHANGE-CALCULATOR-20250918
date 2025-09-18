@@ -1,0 +1,52 @@
+/*Bootstrap jsDelivr
+button comparison, HTML&CSS with "button-style" VS HTML&bootstrap
+
+  <button id="calculate-change" onclick="handleClickEvent()">Calculate Change</button>
+  <button class="btn btn-success" id="calculate-change" onclick="handleClickEvent()">Calculate Change</button>
+  
+  <button class="button-style">Click Me!</button>
+  <button type="button" class="btn btn-success">Success</button>
+
+.button-style {
+    background-color: green;
+    color: yellow;
+    border-radius: 20px;
+}
+
+https://www.w3schools.com/css/default.asp
+https://www.w3schools.com/bootstrap5/index.php
+*/
+
+/*
+body {
+    background-color: brown;
+    width: max-content;
+    height: max-content;
+    text-align: center;
+    
+}
+
+h1 {
+    background-color: grey;
+    color: white;
+}
+
+label {
+    background-color: red;
+    color: white;
+}
+
+p {
+    background-color: greenyellow;
+    color: darkgreen;
+}
+
+div {
+    background-color: black;
+    color: white;
+}
+
+input.amount-received {
+    background-color: blue;
+}
+*/
